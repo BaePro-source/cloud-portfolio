@@ -9,33 +9,37 @@ headless: true
 # Order that this section appears on the page.
 weight: 30
 
-title: 대학교
+title: 학력
 subtitle:
 
 # Date format for experience
 #   Refer to https://docs.hugoblox.com/customization/#date-format
 date_format: Jan 2006
 
-# Experiences.
-#   Add/remove as many `experience` items below as you like.
-#   Required fields are `title`, `company`, and `date_start`.
-#   Leave `date_end` empty if it's your current employer.
-#   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
 experience:
-  - title: 학생
-    school: 전북특별자치도 전주시 덕진구 백제대로 567 전북대학교 전주캠퍼스
-    school_url: 'https://www.jbnu.ac.kr/web/index.do'
+  - title: 석사과정 · 전자정보공학부 (컴퓨터공학)
+    company: 전북대학교 대학원
+    company_url: 'https://www.jbnu.ac.kr/'
+    company_logo: ''
+    location: 전주
+    date_start: '2026-09-01'
+    date_end: ''
+    description: |2-
+        * 2028년 9월 졸업 예정
+        * 연구 분야: 컴퓨터 비전, 멀티모달 딥러닝
+        * AAAI 2027 논문 채택 (JBNU MACS)
+
+  - title: 학사 · 산업정보시스템공학과 / 컴퓨터인공지능학부 복수전공
+    company: 전북대학교
+    company_url: 'https://www.jbnu.ac.kr/'
     company_logo: ''
     location: 전주
     date_start: '2021-03-02'
-    date_end: ''
+    date_end: '2026-08-31'
     description: |2-
-        활동:
-        
         * 전북 공공데이터 창업경진대회 '특별상'
         * LG CNS 최적화 공모전 참여
-        * 전북대학교 산업정보시스템공학과 제 40대 'VIEW' 학생회 행사지원부장     
-        * 컴퓨터인공지능학부 복수전공
+        * 산업정보시스템공학과 제40대 'VIEW' 학생회 행사지원부장
 
 design:
   columns: '1'

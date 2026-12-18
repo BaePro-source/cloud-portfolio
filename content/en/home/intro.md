@@ -20,7 +20,7 @@ author: admin
 #  css_class: fullscreen
 ---
 
-👋 Hello! I'm Jaehun Bae! I'm a third-year student at **Jeonbuk National University**, majoring in **Industrial Information Systems Engineering** and pursuing a double major in **Computer & AI Engineering**!
+👋 Hello! I'm Jaehun Bae! I'm a master's student in **Computer Engineering** (Division of Electronics and Information Engineering) at **Jeonbuk National University**!
 {style="font-size: 1.2rem; background: linear-gradient(to right, #e0c3fc 0%, #8ec5fc 50%, #a1c4fd 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"}
 
-I'm an aspiring AI developer focused on **AI Agents** and **CNN-based Deep Learning**. Check out my [About](/cloud-portfolio/en/about) page to learn more! 🤖
+My paper was accepted to **AAAI 2027**, and I research and build **computer vision / multimodal deep learning** models and **LLM-based AI Agents**. Check out my [About](/cloud-portfolio/en/about/) page to learn more! 🤖

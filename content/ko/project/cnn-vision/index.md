@@ -1,29 +1,21 @@
 ---
-title: CNN 이미지 분류 모델
-summary: PyTorch CNN으로 구현한 이미지 분류 및 객체 탐지 프로젝트
+title: 실시간 숫자·자세 인식 앱
+summary: Flutter 카메라 앱과 FastAPI 서버를 연결한 MNIST CNN 숫자 인식 + 온디바이스 자세 인식
 tags:
-  - cnn
+  - cv
   - deeplearning
-  - ai
-date: 2025-05-01
-external_link: https://github.com/BaePro-source
-image:
-  caption: 'CNN Model Architecture'
-  focal_point: Smart
-  preview_only: false
+  - web
+date: 2026-03-12
+external_link: https://github.com/BaePro-source/DIGIT_STREAM_CV_APP
 ---
 
-## CNN 기반 이미지 분류 프로젝트
+## 실시간 숫자·자세 인식 앱
 
-PyTorch를 사용하여 Convolutional Neural Network(CNN)를 직접 설계하고, 이미지 분류 및 특징 추출 모델을 구현한 프로젝트입니다.
+Flutter 모바일 앱의 카메라 입력으로 두 가지 컴퓨터 비전 기능을 제공하는 프로젝트입니다.
 
-### 주요 구현 내용
-- **CNN 아키텍처 설계**: Conv2d, BatchNorm, MaxPooling, Dropout 레이어 구성
-- **Transfer Learning**: ResNet, VGG 등 사전 학습 모델 파인튜닝
-- **데이터 증강**: RandomFlip, RandomCrop, ColorJitter를 이용한 오버피팅 방지
-- **모델 평가**: Confusion Matrix, Precision/Recall/F1-Score 분석
+### 주요 기능
+- **숫자 인식 (서버)**: 카메라 프레임 → FastAPI → OpenCV 전처리 → PyTorch MNIST CNN 추론 → 실시간 결과 표시
+- **자세 인식 (온디바이스)**: Google ML Kit로 관절 랜드마크를 추출해 스켈레톤으로 시각화
 
 ### 기술 스택
-- Python, PyTorch, torchvision
-- NumPy, Matplotlib (시각화)
-- CUDA (GPU 가속 학습)
+Flutter, FastAPI, PyTorch, OpenCV, Google ML Kit

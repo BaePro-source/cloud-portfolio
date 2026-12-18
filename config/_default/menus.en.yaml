@@ -16,18 +16,6 @@ main:
     url: skill/
     weight: 40
     identifier: skills
-  - name: Portfolio
-    url: '#'
-    weight: 50
-    identifier: portfolio
-  - name: School project
-    url: project/
-    weight: 51
-    parent: portfolio
-  - name: Personal project
-    url: skill/
-    weight: 52
-    parent: portfolio
   - name: Contact
     url: contact/
     weight: 60

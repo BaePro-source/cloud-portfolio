@@ -11,7 +11,7 @@ headless: true
 weight: 35
 
 title: 프로젝트
-subtitle: AI 프로젝트 & 개인 프로젝트
+subtitle: 연구 · AI · 풀스택 프로젝트
 
 content:
   # Page type to display. E.g. project.
@@ -29,11 +29,13 @@ content:
     - name: 모두
       tag: '*'
     - name: AI Agent
-      tag: agent
-    - name: CNN / 딥러닝
-      tag: cnn
-    - name: 데이터 분석
-      tag: DA
+      tag: 'agent'
+    - name: 컴퓨터 비전
+      tag: 'cv'
+    - name: 풀스택 · 백엔드
+      tag: 'web'
+    - name: 데이터 · 기초
+      tag: 'data'
 
 design:
   columns: '1'

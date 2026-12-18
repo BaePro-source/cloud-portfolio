@@ -11,7 +11,7 @@ headless: true
 weight: 35
 
 title: Projects
-subtitle: AI Projects & Personal Projects
+subtitle: Research, AI & Full-stack Projects
 
 content:
   # Page type to display. E.g. project.
@@ -26,14 +26,16 @@ content:
   # To filter by a specific tag, set `tag` to an existing tag name.
   # To remove the toolbar, delete the entire `filter_button` block.
   filter_button:
-    - name: ALL
+    - name: All
       tag: '*'
     - name: AI Agent
-      tag: agent
-    - name: CNN / Deep Learning
-      tag: cnn
-    - name: Data Analysis
-      tag: DA
+      tag: 'agent'
+    - name: Computer Vision
+      tag: 'cv'
+    - name: Full-stack · Backend
+      tag: 'web'
+    - name: Data · Fundamentals
+      tag: 'data'
 
 design:
   columns: '1'

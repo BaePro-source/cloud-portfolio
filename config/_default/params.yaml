@@ -18,8 +18,8 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: '전북대학교'
-    description: '인공지능, AI Agent, 딥러닝에 관심이 많습니다.'
-    twitter: 'GetResearchDev'
+    description: '전북대학교 석사과정 배재훈의 포트폴리오. AAAI 2027 논문, 컴퓨터 비전·멀티모달 딥러닝, LLM 기반 AI Agent 프로젝트.'
+    twitter: ''
     index: true
     verification:
       google: 'Io1YyMrkuozFBMhZesFNC0rIt3dpwrzU22lJtmaIUq0' 
@@ -78,7 +78,7 @@ features:
   privacy_pack:
     enable: false
   repository:
-    url: 'https://github.com/BaePro-source/BaePro-source.github.io'
+    url: 'https://github.com/BaePro-source/cloud-portfolio'
     content_dir: content
     branch: main
   avatar:

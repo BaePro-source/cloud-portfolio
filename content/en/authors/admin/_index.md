@@ -6,7 +6,7 @@ title: Jaehun Bae
 superuser: true
 
 # Role/position
-role: Industrial and Information Systems Engineering & Computer and Artificial Intelligence Engineering, Jeonbuk National University
+role: M.S. Student in Computer Engineering, Jeonbuk National University | AI Engineer
 
 
 # Status emoji
@@ -19,7 +19,7 @@ status:
 #  url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: Interested in AI Agents, Deep Learning, and CNN-based computer vision.
+bio: Researching and building computer vision / multimodal deep learning models and LLM-based AI Agents.
 
 #interests:
 #- Artificial Intelligence
@@ -57,8 +57,8 @@ social:
     label: LinkedIn Main
   - icon: graduation-cap
     icon_pack: fas
-    link: https://ise.jbnu.ac.kr/ise/index.do
-    label: JBNU Industrial Information Systems Engineering
+    link: https://www.jbnu.ac.kr/
+    label: Jeonbuk National University
   - icon: discord
     icon_pack: fab
     link: https://discord.gg/hx8S5E9D
@@ -74,8 +74,8 @@ social:
 #email: ""
 ---
 
-Jaehun Bae is a student at Jeonbuk National University in Jeonju, South Korea, majoring in Industrial Information Systems Engineering with a double major in Computer & AI Engineering. He is passionate about Artificial Intelligence, AI Agents, and CNN-based deep learning, and enjoys continuously learning and applying cutting-edge technologies.
+Jaehun Bae is a master's student in Computer Engineering (Division of Electronics and Information Engineering) at Jeonbuk National University, expected to graduate in September 2028. He completed his undergraduate studies in Industrial & Information Systems Engineering with a double major in Computer & AI Engineering.
 
-He is building hands-on experience with PyTorch and Python, implementing machine learning and deep learning models from scratch. His goal is to expand his expertise in LLM-based AI Agent design and CNN-powered computer vision applications.
+His multimodal deep learning research on exercise motion analysis using MediaPipe and Optical Flow was accepted to **AAAI 2027**. Beyond research, he builds projects end to end, from models to deployed services: a sign-language-based contactless authentication system, a multi-agent stock analysis pipeline, and microservice-based web platforms.
 
-{{< icon name="download" pack="fas" >}} {{< staticref "uploads/이력서.pdf" "newtab" >}}Download{{< /staticref >}} Jaehun Bae's Resume.
+He is looking for **full-time and internship opportunities** in computer vision and LLM-based AI Agents.

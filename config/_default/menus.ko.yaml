@@ -16,18 +16,6 @@ main:
     url: skill/
     weight: 40
     identifier: skills
-  - name: 포트폴리오
-    url: '#'
-    weight: 50
-    identifier: portfolio
-  - name: 학교 프로젝트
-    url: project/
-    weight: 51
-    parent: portfolio
-  - name: 개인 프로젝트
-    url: skill/
-    weight: 52
-    parent: portfolio
   - name: 연락처
     url: contact/
     weight: 60

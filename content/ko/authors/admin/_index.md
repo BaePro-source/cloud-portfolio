@@ -6,7 +6,7 @@ title: 배재훈
 superuser: true
 
 # Role/position
-role: 전북대학교 산업정보시스템공학과 · 컴퓨터인공지능학부 | AI 개발자 지망생
+role: 전북대학교 전자정보공학부(컴퓨터공학) 석사과정 | AI 엔지니어
 
 # Status emoji
 status:
@@ -18,7 +18,7 @@ status:
 #  url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: Interested in AI Agents, Deep Learning, and CNN-based computer vision.
+bio: 컴퓨터 비전·멀티모달 딥러닝과 LLM 기반 AI Agent를 연구하고 개발합니다.
 
 #interests:
 #- Artificial Intelligence
@@ -56,8 +56,8 @@ social:
     label: 링크드인 프로필
   - icon: graduation-cap
     icon_pack: fas
-    link: https://ise.jbnu.ac.kr/ise/index.do
-    label: 전북대학교 산업정보시스템공학과
+    link: https://www.jbnu.ac.kr/
+    label: 전북대학교
   - icon: discord
     icon_pack: fab
     link: https://discord.gg/hx8S5E9D
@@ -73,10 +73,8 @@ social:
 #email: ""
 ---
 
-배재훈은 대한민국 전주시에 위치한 전북대학교에서 산업정보시스템공학과를 전공하고 컴퓨터인공지능학부를 복수전공하고 있습니다. 인공지능, AI Agent, CNN 기반 딥러닝 분야에 관심이 있으며, 끊임없이 새로운 기술을 배우고 적용하는 것을 즐깁니다.
+배재훈은 전북대학교 전자정보공학부(컴퓨터공학) 석사과정에 재학 중이며, 2028년 9월 졸업 예정입니다. 학부에서는 산업정보시스템공학과를 전공하고 컴퓨터인공지능학부를 복수전공했습니다.
 
-PyTorch와 Python을 기반으로 머신러닝·딥러닝 모델을 직접 구현하고 실습하며 역량을 쌓고 있습니다. 앞으로 LLM 기반 AI Agent 설계와 CNN을 활용한 컴퓨터 비전 분야로 전문성을 확장해 나가는 것이 목표입니다.
+MediaPipe와 Optical Flow로 운동 동작을 분석하는 멀티모달 딥러닝 연구로 **AAAI 2027**에 논문이 채택되었습니다. 연구 외에도 수어 기반 비접촉 인증 시스템, 주식 분석 멀티 에이전트, MSA 기반 웹 서비스 등 모델부터 서비스 배포까지 직접 만드는 프로젝트를 꾸준히 진행하고 있습니다.
 
-
-{{< icon name="download" pack="fas" >}} {{< staticref "uploads/이력서.pdf" "newtab" >}}다운로드{{< /staticref >}} 배재훈 이력서.
-
+컴퓨터 비전과 LLM 기반 AI Agent 분야의 **취업·인턴 기회**를 찾고 있습니다.

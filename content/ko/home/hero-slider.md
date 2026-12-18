@@ -15,7 +15,7 @@ design:
     <div class="slide-content">
       <h1>AI Agent의 시대</h1>
       <p>LLM 기반 자율 에이전트로 만드는 지능형 자동화</p>
-      <a href="/cloud-portfolio/ko/contact/" class="btn btn-primary">함께하기</a>
+      <a href="/cloud-portfolio/contact/" class="btn btn-primary">함께하기</a>
     </div>
   </div>
   
@@ -23,7 +23,7 @@ design:
     <div class="slide-content">
       <h1>딥러닝으로 보는 세상</h1>
       <p>CNN으로 구현하는 컴퓨터 비전과 이미지 인식</p>
-      <a href="/cloud-portfolio/ko/project/" class="btn btn-primary">프로젝트 보기</a>
+      <a href="/cloud-portfolio/project/" class="btn btn-primary">프로젝트 보기</a>
     </div>
   </div>
   
@@ -31,7 +31,7 @@ design:
     <div class="slide-content">
       <h1>인공지능의 미래</h1>
       <p>머신러닝과 딥러닝으로 세상을 변화시키는 AI 여정</p>
-      <a href="/cloud-portfolio/ko/about/" class="btn btn-primary">더 알아보기</a>
+      <a href="/cloud-portfolio/about/" class="btn btn-primary">더 알아보기</a>
     </div>
   </div>
   
